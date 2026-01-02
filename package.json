@@ -8,7 +8,11 @@
   },
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": "16"
+  },
   "devDependencies": {
     "node-sass": "^9.0.0"
   }
+  
 }
